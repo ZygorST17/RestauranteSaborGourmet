@@ -1,0 +1,31 @@
+========================================
+        RESTAURANTE SABOR GOURMET       
+             RUC: 20123456789           
+        Av. Alfredo Mendiola 3520       
+               Lima, Perú               
+========================================
+COMPROBANTE: BOLETA
+NÚMERO:      B001-49706010
+FECHA:       2026-05-28 21:28:20
+MESA:        Mesa ??
+ATENDIDO POR: Sergio Soto
+========================================
+CLIENTE:     Anuel Lazo
+DNI/RUC:     98745612
+========================================
+CANT  PRODUCTO           P.UNIT  TOTAL   
+----------------------------------------
+2     Ají de Gallina     28,00   56,00   
+2     Anticuchos de C... 22,00   44,00   
+2     Pisco Sour Clásico 20,00   40,00   
+========================================
+SUBTOTAL:                     S/.  70,00
+IGV (18%):                     S/.  12,60
+TOTAL A PAGAR:                S/.  82,60
+========================================
+MÉTODO DE PAGO:  EFECTIVO
+EFECTIVO RECIB.: S/. 100,00
+VUELTO:          S/.  17,40
+========================================
+      ¡GRACIAS POR SU PREFERENCIA!      
+========================================

@@ -1,0 +1,69 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R ] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 1506 >>
+stream
+BT
+/F1 10 Tf
+12 TL
+50 800 Td
+(========================================) Tj T*
+(        RESTAURANTE SABOR GOURMET       ) Tj T*
+(             RUC: 20123456789           ) Tj T*
+(        Av. Alfredo Mendiola 3520       ) Tj T*
+(               Lima, Perú               ) Tj T*
+(========================================) Tj T*
+(COMPROBANTE: BOLETA) Tj T*
+(NÚMERO:      B001-69410913) Tj T*
+(FECHA:       2026-05-29 00:06:05) Tj T*
+(MESA:        Mesa ??) Tj T*
+(ATENDIDO POR: Sergio Soto) Tj T*
+(========================================) Tj T*
+(CLIENTE:     Karen Salazar) Tj T*
+(DNI/RUC:     08016423) Tj T*
+(========================================) Tj T*
+(CANT  PRODUCTO           P.UNIT  TOTAL   ) Tj T*
+(----------------------------------------) Tj T*
+(2     Alfajores de Ha... 6,00    12,00   ) Tj T*
+(2     Arroz con Leche    8,00    16,00   ) Tj T*
+(2     Chicharrón de P... 30,00   60,00   ) Tj T*
+(2     Chupe de Camarones 45,00   90,00   ) Tj T*
+(2     Emoliente Especial 7,00    14,00   ) Tj T*
+(========================================) Tj T*
+(SUBTOTAL:                     S/.  96,00) Tj T*
+(IGV \(18%\):                     S/.  17,28) Tj T*
+(TOTAL A PAGAR:                S/. 113,28) Tj T*
+(========================================) Tj T*
+(MÉTODO DE PAGO:  EFECTIVO) Tj T*
+(EFECTIVO RECIB.: S/. 200,00) Tj T*
+(VUELTO:          S/.  86,72) Tj T*
+(========================================) Tj T*
+(      ¡GRACIAS POR SU PREFERENCIA!      ) Tj T*
+(========================================) Tj T*
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000116 00000 n 
+0000000211 00000 n 
+0000000337 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1894
+%%EOF

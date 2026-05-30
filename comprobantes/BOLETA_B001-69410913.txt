@@ -1,0 +1,33 @@
+========================================
+        RESTAURANTE SABOR GOURMET       
+             RUC: 20123456789           
+        Av. Alfredo Mendiola 3520       
+               Lima, Perú               
+========================================
+COMPROBANTE: BOLETA
+NÚMERO:      B001-69410913
+FECHA:       2026-05-29 00:06:05
+MESA:        Mesa ??
+ATENDIDO POR: Sergio Soto
+========================================
+CLIENTE:     Karen Salazar
+DNI/RUC:     08016423
+========================================
+CANT  PRODUCTO           P.UNIT  TOTAL   
+----------------------------------------
+2     Alfajores de Ha... 6,00    12,00   
+2     Arroz con Leche    8,00    16,00   
+2     Chicharrón de P... 30,00   60,00   
+2     Chupe de Camarones 45,00   90,00   
+2     Emoliente Especial 7,00    14,00   
+========================================
+SUBTOTAL:                     S/.  96,00
+IGV (18%):                     S/.  17,28
+TOTAL A PAGAR:                S/. 113,28
+========================================
+MÉTODO DE PAGO:  EFECTIVO
+EFECTIVO RECIB.: S/. 200,00
+VUELTO:          S/.  86,72
+========================================
+      ¡GRACIAS POR SU PREFERENCIA!      
+========================================
